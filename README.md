@@ -25,7 +25,7 @@
 
 ## Хобби
 
-| Game Development | 3D Modeling |
-| :---: | :---: |
-| <img src="https://skillicons.dev/icons?i=cs,unity&theme=dark&perline=10"> | <img src="https://skillicons.dev/icons?i=blender&theme=dark&perline=10"> |
+| Game Development |
+| :---: |
+| ![My Skills](https://go-skill-icons.vercel.app/api/icons?i=unity,cs,blender,krita,aseprite,affinity&theme=dark&perline=10) |
 
